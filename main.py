@@ -3,7 +3,7 @@
 
 The crypto market on 6 Dec 2026 is a bloodbath: BTC down double-digit
 percent with billions of dollars in liquidations. One drop of blood
-says it all, sharply and with a grim sense of humour.
+says it all, bluntly and with gallows humour.
 
 The program writes exactly one emoji, U+1FA78 DROP OF BLOOD, to
 /output/entry.txt: no trailing newline, no spaces, no other characters.
